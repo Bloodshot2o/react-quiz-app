@@ -25,7 +25,7 @@ A beautiful and responsive quiz application built with **React**, featuring:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/react-quiz-app.git
+git clone [https://github.com/YOUR_USERNAME/react-quiz-app.git](https://github.com/Bloodshot2o/react-quiz-app)
 cd react-quiz-app
 2. Install Dependencies
 Make sure you have Node.js installed, then:
@@ -38,3 +38,4 @@ bash
 Copy code
 npm start
 The app will run on http://localhost:3000
+
